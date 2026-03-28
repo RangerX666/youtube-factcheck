@@ -1,0 +1,8 @@
+{
+  "subdomain": "factcheck",
+  "source_folder": "youtube-factcheck",
+  "auth_required": false,
+  "auth_user": "",
+  "auth_pass": "",
+  "ssl": true
+}
